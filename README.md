@@ -22,3 +22,4 @@ A ChatGPT-style chatbot that answers questions from company documents using RAG 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+NOTE : The data folders contain dummy pdf files!!!
